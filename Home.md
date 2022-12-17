@@ -1,3 +1,4 @@
+*from https://github.com/MycroftAI/mycroft-precise/wiki/Training-your-own-wake-word*
 
 # How to train your own wake word
 
