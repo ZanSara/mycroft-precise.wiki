@@ -230,22 +230,3 @@ precise-listen hey-computer.net
 
 Finally, if there are still too many false activations we can add more audio to
 `data/random` and repeat the process. If it looks good, continue below.
-
-### Converting the Model
-
-So far, we've only dealt with `.net` files. This extension used throughout
-Precise represents an HDF5 model file trained with Keras. To reduce
-runtime dependencies, you must convert the `.net` Keras model into a
-`.pb` TensorFlow model. Do this with the following command:
-
-```bash
-precise-convert hey-computer.net
-```
-
-That's it! Now the final, exported model consists of the following two files:
-
- - `hey-computer.pb`
- - `hey-computer.pb.params`
-
-The first contains the TensorFlow neural network and the second contains
-details specific to Precise for how the audio was processed for the network.
